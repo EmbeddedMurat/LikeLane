@@ -1,0 +1,14 @@
+dist/
+local/
+*.dat
+*.flag
+*.exe
+*.zip
+*.pdb
+*.lnk
+client.txt
+rules.txt
+last-sync.txt
+checkpoint.txt
+.env
+.vs/
